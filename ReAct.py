@@ -1,5 +1,5 @@
 # Pattern 3: Planning / ReAct. Tool use inside a loop: Thought -> Action -> Observation -> repeat -> final answer.
-from llm import chat, add
+from llms import chat, add
 from tools import tool_descriptions, run_tool_calls, extract
 
 REACT_PROMPT = """You solve problems by looping through Thought, Action, Observation.

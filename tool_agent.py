@@ -1,6 +1,6 @@
 # Pattern 2: Tool use. One round: LLM asks for a tool -> we run it -> LLM answers using the result.
-from llm import chat, add
-from tools import tool_descriptions, run_tool_calls
+from llms import chat, add
+from tools import tool_descriptions, run_tool_calls, extract
 
 TOOL_PROMPT = """You are an assistant with tools. Available tools:
 {tools}
